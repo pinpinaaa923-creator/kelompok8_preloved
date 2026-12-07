@@ -36,7 +36,7 @@ kelompok8_preloved/
 Buka terminal (Command Prompt / PowerShell / Terminal VS Code), lalu jalankan perintah berikut:
 
 ```text
-git clone <URL_REPOSITORI_GITHUB_ANDA>
+git clone https://github.com/pinpinaaa923-creator/kelompok8_preloved
 cd kelompok8_preloved
 ```
 ### Langkah 2: Instal Pustaka yang Dibutuhkan
