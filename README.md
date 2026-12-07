@@ -33,11 +33,10 @@ kelompok8_preloved/
 
 ## 3. Cara Instalasi & Menjalankan Kode
 ### Langkah 1: Clone Repositori dari GitHub
-Buka terminal (Command Prompt / PowerShell / Terminal VS Code), lalu jalankan perintah berikut:
+Buka vscode lalu tekan `Clone Git Repository` di bagian tengah kemudian copy url ripository githubnya :
 
 ```text
-git clone https://github.com/pinpinaaa923-creator/kelompok8_preloved
-cd kelompok8_preloved
+https://github.com/pinpinaaa923-creator/kelompok8_preloved
 ```
 ### Langkah 2: Instal Pustaka yang Dibutuhkan
 Pastikan posisi terminal berada di folder utama yang memiliki file requirements.txt, kemudian instal seluruh dependensi:
