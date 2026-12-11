@@ -92,3 +92,6 @@ Local URL: http://localhost:8501
     - Katalog Produk: Menampilkan kartu visual produk lengkap dengan foto, ukuran, harga, dan tautan langsung ke halaman Preloved.
 
     - Data Tabel: Menampilkan seluruh atribut data secara tabular beserta tombol Unduh CSV.
+
+Note:
+Good :)
